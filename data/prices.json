@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "gold": {
     "usd_per_oz": 3731.419922,
     "source": "gold-api.com (XAU spot)",
     "url": "https://api.gold-api.com/price/XAU",
-    "date": "2026-12-12T07:48:26Z"
+    "date": "2026-12-13T06:01:58Z"
   },
   "fx": {
     "usd_per_eur": 1.082,
