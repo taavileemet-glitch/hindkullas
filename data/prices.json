@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "gold": {
-    "usd_per_oz": 3711.290039,
+    "usd_per_oz": 3657.75,
     "source": "gold-api.com (XAU spot)",
     "url": "https://api.gold-api.com/price/XAU",
-    "date": "2026-12-17T19:54:07Z"
+    "date": "2026-12-19T19:14:41Z"
   },
   "fx": {
-    "usd_per_eur": 1.0711,
+    "usd_per_eur": 1.0704,
     "source": "Euroopa Keskpank (EKP) viitekurss",
     "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=1&format=csvdata",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "items": [
     {
